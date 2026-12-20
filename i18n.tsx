@@ -348,6 +348,18 @@ const en = {
   noOrdersMatch: "No orders match this filter.",
   qtyShort: "Qty",
   selectProductLabel: "PIECE",
+  changePasswordBtn: "CHANGE PASSWORD",
+  changePasswordTitle: "Change Admin Password",
+  currentPasswordLabel: "CURRENT PASSWORD",
+  newPasswordLabel: "NEW PASSWORD",
+  confirmNewPasswordLabel: "CONFIRM NEW PASSWORD",
+  passwordChangedToast: "Admin password changed successfully.",
+  errCurrentPassWrong: "Current password is incorrect.",
+  errPassTooShort: "New password must be at least 4 characters.",
+  errPassMismatch: "New passwords do not match.",
+  securityTitle: "Security & Admin Access",
+  showPassword: "Show",
+  hidePassword: "Hide",
 } as const;
 
 const ar: { [K in keyof typeof en]: string } = {
@@ -695,6 +707,18 @@ const ar: { [K in keyof typeof en]: string } = {
   noOrdersMatch: "لا توجد طلبات مطابقة لهذا الفلتر.",
   qtyShort: "الكمية",
   selectProductLabel: "القطعة",
+  changePasswordBtn: "تغيير كلمة المرور",
+  changePasswordTitle: "تغيير كلمة مرور الأدمن",
+  currentPasswordLabel: "كلمة المرور الحالية",
+  newPasswordLabel: "كلمة المرور الجديدة",
+  confirmNewPasswordLabel: "تأكيد كلمة المرور الجديدة",
+  passwordChangedToast: "تم تغيير كلمة مرور الأدمن بنجاح.",
+  errCurrentPassWrong: "كلمة المرور الحالية غير صحيحة.",
+  errPassTooShort: "كلمة المرور الجديدة يجب أن تكون ٤ خانات على الأقل.",
+  errPassMismatch: "كلمتا المرور الجديدتان غير متطابقتين.",
+  securityTitle: "الأمان وكلمة المرور",
+  showPassword: "إظهار",
+  hidePassword: "إخفاء",
 };
 
 export type Key = keyof typeof en;

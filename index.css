@@ -6272,3 +6272,105 @@ select.field option { background: #111; color: var(--ivory); }
     print-color-adjust: exact;
   }
 }
+
+/* ============================================================
+   Change Admin Password Modal & Security Card
+   ============================================================ */
+
+.pass-modal {
+  position: relative;
+  z-index: 2;
+  width: min(440px, 92vw);
+  border: 1px solid rgba(198, 161, 91, 0.55);
+  background: #080807;
+  padding: 0;
+  box-shadow: 0 0 0 4px rgba(198, 161, 91, 0.08), 0 32px 80px rgba(0, 0, 0, 0.75);
+  animation: dockIn 0.35s var(--ease);
+  pointer-events: auto;
+  margin: auto;
+}
+
+.pass-modal-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pass-modal-icon {
+  font-size: 20px;
+  color: var(--gold);
+  flex: 0 0 auto;
+}
+
+.pass-modal-form {
+  padding: 22px;
+  display: grid;
+  gap: 16px;
+}
+
+.pass-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.pass-input-wrap .field {
+  width: 100%;
+  padding-inline-end: 38px;
+}
+
+.pass-eye-btn {
+  position: absolute;
+  inset-inline-end: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: 0;
+  color: var(--gold-matte);
+  padding: 6px;
+  font-size: 14px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.pass-eye-btn:hover {
+  color: var(--gold-bright);
+}
+
+.admin-security-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 16px 18px;
+  border: 1px solid rgba(198, 161, 91, 0.35);
+  background: rgba(14, 13, 11, 0.7);
+}
+
+.asc-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.asc-icon {
+  font-size: 24px;
+  color: var(--gold);
+}
+
+.asc-info strong {
+  display: block;
+  font-size: 13.5px;
+  color: var(--gold-bright);
+}
+
+.asc-info p {
+  margin: 2px 0 0;
+  font-size: 16px;
+  letter-spacing: 0.3em;
+  color: var(--gold-matte);
+}
